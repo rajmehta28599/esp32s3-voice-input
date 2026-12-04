@@ -1,0 +1,76 @@
+{
+  "_note": "Sample menu: replace it with your own. aliases = every way customers say the item, in English, Hindi or Gujarati script. say = how the system says it. ask_variant = ask for a choice when the customer did not name one.",
+  "variant_say": {
+    "butter":   {"en": "butter",   "hi": "बटर",            "gu": "બટર"},
+    "oil":      {"en": "oil",      "hi": "तेल वाली",        "gu": "તેલવાળી"},
+    "plain":    {"en": "plain",    "hi": "सादी",           "gu": "સાદી"},
+    "garlic":   {"en": "garlic",   "hi": "गार्लिक",          "gu": "ગાર્લિક"},
+    "mild":     {"en": "mild",     "hi": "कम तीखा",         "gu": "ઓછું તીખું"},
+    "spicy":    {"en": "spicy",    "hi": "तीखा",           "gu": "તીખું"},
+    "sugar":    {"en": "sugar",    "hi": "चीनी वाली",        "gu": "ખાંડવાળી"},
+    "no sugar": {"en": "no sugar", "hi": "बिना चीनी की",     "gu": "ખાંડ વગરની"},
+    "sweet":    {"en": "sweet",    "hi": "मीठी",           "gu": "મીઠી"},
+    "salty":    {"en": "salty",    "hi": "नमकीन",          "gu": "ખારી"}
+  },
+  "items": {
+    "roti": {
+      "say": {"hi": "रोटी", "gu": "રોટલી"},
+      "aliases": ["roti", "rotis", "chapati", "chapatis", "phulka", "रोटी", "रोटियां", "रोटियाँ", "चपाती", "फुल्का", "फुलका", "રોટલી", "રોટી", "રોટલીઓ", "ચપાતી", "ફુલકા"],
+      "variants": {
+        "butter": ["butter", "buttered", "makhan", "बटर", "मक्खन", "मक्खन वाली", "બટર", "માખણ", "માખણવાળી"],
+        "oil": ["oil", "oiled", "tel", "तेल", "ऑयल", "તેલ", "ઓઇલ", "તેલવાળી"],
+        "plain": ["plain", "without", "sada", "saadi", "सादी", "सादा", "प्लेन", "સાદી", "સાદું", "પ્લેન", "કોરી"]
+      },
+      "ask_variant": true
+    },
+    "naan": {
+      "say": {"hi": "नान", "gu": "નાન"},
+      "aliases": ["naan", "nan", "naans", "नान", "નાન"],
+      "variants": {
+        "butter": ["butter", "buttered", "makhan", "बटर", "मक्खन", "બટર", "માખણ"],
+        "garlic": ["garlic", "lasun", "गार्लिक", "लहसुन", "ગાર્લિક", "લસણ"],
+        "plain": ["plain", "sada", "सादी", "सादा", "प्लेन", "સાદી", "સાદું", "પ્લેન"]
+      },
+      "ask_variant": true
+    },
+    "dal tadka": {
+      "say": {"hi": "दाल तड़का", "gu": "દાળ તડકા"},
+      "aliases": ["dal tadka", "dal", "daal", "दाल तड़का", "दाल", "દાળ તડકા", "દાલ તડકા", "દાળ", "દાલ"],
+      "variants": {},
+      "ask_variant": false
+    },
+    "paneer butter masala": {
+      "say": {"hi": "पनीर बटर मसाला", "gu": "પનીર બટર મસાલા"},
+      "aliases": ["paneer butter masala", "paneer", "paneer masala", "पनीर बटर मसाला", "पनीर मसाला", "पनीर", "પનીર બટર મસાલા", "પનીર મસાલા", "પનીર"],
+      "variants": {
+        "mild": ["mild", "less spicy", "कम तीखा", "कम तीखी", "कम मिर्च", "ઓછું તીખું", "ઓછી તીખી", "મોળું"],
+        "spicy": ["spicy", "hot", "तीखा", "तीखी", "स्पाइसी", "તીખું", "તીખી", "સ્પાઇસી"]
+      },
+      "ask_variant": true
+    },
+    "chai": {
+      "say": {"hi": "चाय", "gu": "ચા"},
+      "aliases": ["chai", "tea", "cha", "चाय", "टी", "ચા", "ચાય"],
+      "variants": {
+        "no sugar": ["no sugar", "without sugar", "sugarless", "sugar free", "बिना चीनी", "चीनी के बिना", "बिना शक्कर", "फीकी", "शुगर फ्री", "ખાંડ વગર", "ખાંડ વગરની", "વગર ખાંડ", "મોળી", "સુગર ફ્રી"],
+        "sugar": ["sugar", "चीनी", "शक्कर", "ખાંડ", "ખાંડવાળી"]
+      },
+      "ask_variant": false
+    },
+    "buttermilk": {
+      "say": {"hi": "छाछ", "gu": "છાશ"},
+      "aliases": ["buttermilk", "butter milk", "chaas", "chaach", "chhaas", "chas", "छाछ", "छास", "मट्ठा", "बटरमिल्क", "बटर मिल्क", "છાશ", "છાસ", "બટરમિલ્ક", "બટર મિલ્ક"],
+      "variants": {},
+      "ask_variant": false
+    },
+    "lassi": {
+      "say": {"hi": "लस्सी", "gu": "લસ્સી"},
+      "aliases": ["lassi", "लस्सी", "લસ્સી"],
+      "variants": {
+        "sweet": ["sweet", "meethi", "मीठी", "मीठा", "स्वीट", "મીઠી", "મીઠું", "સ્વીટ"],
+        "salty": ["salty", "salted", "namkeen", "नमकीन", "साल्टी", "ખારી", "નમકીન", "મીઠાવાળી"]
+      },
+      "ask_variant": true
+    }
+  }
+}

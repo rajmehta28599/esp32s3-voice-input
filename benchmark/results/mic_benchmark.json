@@ -1,0 +1,318 @@
+{
+ "IM69D128S_run1": {
+  "mic": "IM69D128S",
+  "frames": 7101,
+  "lost": 0,
+  "samples_per_second": 16003.3,
+  "clipped": 0,
+  "dc": 0.0,
+  "room_db": -67.5,
+  "sweep_db": -58.2,
+  "response_db": {
+   "250": -55.6,
+   "315": -54.2,
+   "400": -52.1,
+   "500": -54.7,
+   "630": -49.5,
+   "800": -43.7,
+   "1000": -42.2,
+   "1250": -45.6,
+   "1600": -51.8,
+   "2000": -50.4,
+   "2500": -52.1,
+   "3150": -52.9,
+   "4000": -50.0,
+   "5000": -43.6,
+   "6300": -45.3
+  },
+  "quiet": {
+   "speech_above_noise_db": -2.6,
+   "filters": {
+    "off": {
+     "exact": 9,
+     "wrong": 4,
+     "missed": 2,
+     "asked_first": 4,
+     "false": 0
+    },
+    "band": {
+     "exact": 8,
+     "wrong": 5,
+     "missed": 2,
+     "asked_first": 2,
+     "false": 0
+    },
+    "denoise": {
+     "exact": 8,
+     "wrong": 5,
+     "missed": 2,
+     "asked_first": 3,
+     "false": 0
+    }
+   }
+  },
+  "kitchen": {
+   "speech_above_noise_db": 5.8,
+   "filters": {
+    "off": {
+     "exact": 12,
+     "wrong": 2,
+     "missed": 1,
+     "asked_first": 2,
+     "false": 0
+    },
+    "band": {
+     "exact": 11,
+     "wrong": 3,
+     "missed": 1,
+     "asked_first": 1,
+     "false": 0
+    },
+    "denoise": {
+     "exact": 12,
+     "wrong": 2,
+     "missed": 1,
+     "asked_first": 1,
+     "false": 0
+    }
+   }
+  }
+ },
+ "IM69D128S_run2": {
+  "mic": "IM69D128S",
+  "frames": 7100,
+  "lost": 0,
+  "samples_per_second": 16003.8,
+  "clipped": 0,
+  "dc": -0.1,
+  "room_db": -67.7,
+  "sweep_db": -58.2,
+  "response_db": {
+   "250": -61.9,
+   "315": -63.5,
+   "400": -55.8,
+   "500": -56.1,
+   "630": -50.4,
+   "800": -43.5,
+   "1000": -40.7,
+   "1250": -45.0,
+   "1600": -52.8,
+   "2000": -49.6,
+   "2500": -51.5,
+   "3150": -51.7,
+   "4000": -49.9,
+   "5000": -44.9,
+   "6300": -44.0
+  },
+  "quiet": {
+   "speech_above_noise_db": 2.4,
+   "filters": {
+    "off": {
+     "exact": 11,
+     "wrong": 1,
+     "missed": 3,
+     "asked_first": 0,
+     "false": 0
+    },
+    "band": {
+     "exact": 11,
+     "wrong": 1,
+     "missed": 3,
+     "asked_first": 1,
+     "false": 0
+    },
+    "denoise": {
+     "exact": 11,
+     "wrong": 1,
+     "missed": 3,
+     "asked_first": 0,
+     "false": 0
+    }
+   }
+  },
+  "kitchen": {
+   "speech_above_noise_db": 2.0,
+   "filters": {
+    "off": {
+     "exact": 4,
+     "wrong": 5,
+     "missed": 6,
+     "asked_first": 3,
+     "false": 0
+    },
+    "band": {
+     "exact": 4,
+     "wrong": 5,
+     "missed": 6,
+     "asked_first": 3,
+     "false": 0
+    },
+    "denoise": {
+     "exact": 4,
+     "wrong": 5,
+     "missed": 6,
+     "asked_first": 4,
+     "false": 0
+    }
+   }
+  }
+ },
+ "INMP441_run1": {
+  "mic": "INMP441",
+  "frames": 7099,
+  "lost": 0,
+  "samples_per_second": 16002.0,
+  "clipped": 0,
+  "dc": -0.5,
+  "room_db": -59.8,
+  "sweep_db": -44.8,
+  "response_db": {
+   "250": -52.6,
+   "315": -49.1,
+   "400": -44.7,
+   "500": -46.2,
+   "630": -34.9,
+   "800": -30.9,
+   "1000": -28.4,
+   "1250": -32.8,
+   "1600": -40.5,
+   "2000": -34.8,
+   "2500": -39.8,
+   "3150": -39.1,
+   "4000": -36.0,
+   "5000": -31.6,
+   "6300": -31.6
+  },
+  "quiet": {
+   "speech_above_noise_db": 4.8,
+   "filters": {
+    "off": {
+     "exact": 10,
+     "wrong": 3,
+     "missed": 2,
+     "asked_first": 0,
+     "false": 1
+    },
+    "band": {
+     "exact": 9,
+     "wrong": 4,
+     "missed": 2,
+     "asked_first": 0,
+     "false": 1
+    },
+    "denoise": {
+     "exact": 9,
+     "wrong": 4,
+     "missed": 2,
+     "asked_first": 1,
+     "false": 1
+    }
+   }
+  },
+  "kitchen": {
+   "speech_above_noise_db": -1.2,
+   "filters": {
+    "off": {
+     "exact": 7,
+     "wrong": 6,
+     "missed": 2,
+     "asked_first": 3,
+     "false": 0
+    },
+    "band": {
+     "exact": 6,
+     "wrong": 7,
+     "missed": 2,
+     "asked_first": 2,
+     "false": 0
+    },
+    "denoise": {
+     "exact": 7,
+     "wrong": 6,
+     "missed": 2,
+     "asked_first": 2,
+     "false": 0
+    }
+   }
+  }
+ },
+ "INMP441_run2": {
+  "mic": "INMP441",
+  "frames": 7111,
+  "lost": 0,
+  "samples_per_second": 16004.3,
+  "clipped": 0,
+  "dc": -0.5,
+  "room_db": -60.1,
+  "sweep_db": -43.8,
+  "response_db": {
+   "250": -43.6,
+   "315": -47.0,
+   "400": -38.7,
+   "500": -37.5,
+   "630": -36.6,
+   "800": -30.9,
+   "1000": -27.3,
+   "1250": -30.8,
+   "1600": -41.8,
+   "2000": -35.5,
+   "2500": -40.8,
+   "3150": -37.0,
+   "4000": -36.6,
+   "5000": -30.5,
+   "6300": -31.5
+  },
+  "quiet": {
+   "speech_above_noise_db": 8.9,
+   "filters": {
+    "off": {
+     "exact": 14,
+     "wrong": 0,
+     "missed": 1,
+     "asked_first": 0,
+     "false": 0
+    },
+    "band": {
+     "exact": 12,
+     "wrong": 2,
+     "missed": 1,
+     "asked_first": 0,
+     "false": 0
+    },
+    "denoise": {
+     "exact": 14,
+     "wrong": 0,
+     "missed": 1,
+     "asked_first": 1,
+     "false": 0
+    }
+   }
+  },
+  "kitchen": {
+   "speech_above_noise_db": 3.9,
+   "filters": {
+    "off": {
+     "exact": 9,
+     "wrong": 4,
+     "missed": 2,
+     "asked_first": 0,
+     "false": 0
+    },
+    "band": {
+     "exact": 9,
+     "wrong": 4,
+     "missed": 2,
+     "asked_first": 1,
+     "false": 0
+    },
+    "denoise": {
+     "exact": 9,
+     "wrong": 4,
+     "missed": 2,
+     "asked_first": 2,
+     "false": 0
+    }
+   }
+  }
+ }
+}

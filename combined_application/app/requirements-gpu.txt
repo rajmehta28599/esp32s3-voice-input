@@ -1,0 +1,4 @@
+# NVIDIA GPU: recognition in well under a second, without a system-wide CUDA installation (Linux)
+-r requirements.txt
+nvidia-cublas-cu12
+nvidia-cudnn-cu12>=9

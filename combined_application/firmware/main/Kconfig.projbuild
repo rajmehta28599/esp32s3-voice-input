@@ -1,0 +1,72 @@
+menu "Voice board"
+
+    config VOICE_BOARD_NAME
+        string "Board name"
+        default "voice-board-1"
+        help
+            Shown in the PC application. On Wi-Fi the board is reachable as <name>.local, so use only
+            letters, digits and hyphens, and give every board its own name.
+
+    config VOICE_IM69D128S
+        bool "IM69D128S PDM microphone fitted"
+        default y
+
+    config VOICE_SPC18P8LM4H
+        bool "SPC18P8LM4H PDM microphone fitted"
+        default y
+
+    config VOICE_PDM_CLOCK_GPIO
+        int "PDM CLOCK GPIO (shared by both PDM microphones)"
+        depends on VOICE_IM69D128S || VOICE_SPC18P8LM4H
+        default 4
+
+    config VOICE_IM69D128S_DATA_GPIO
+        int "IM69D128S DATA GPIO"
+        depends on VOICE_IM69D128S
+        default 5
+
+    config VOICE_SPC18P8LM4H_DATA_GPIO
+        int "SPC18P8LM4H DATA GPIO"
+        depends on VOICE_SPC18P8LM4H
+        default 6
+        help
+            Every PDM microphone needs its own data pin. The individual test of this microphone uses GPIO5.
+
+    config VOICE_INMP441
+        bool "INMP441 I2S microphone fitted"
+        default y
+
+    config VOICE_I2S_SCK_GPIO
+        int "I2S SCK GPIO"
+        depends on VOICE_INMP441
+        default 15
+
+    config VOICE_I2S_WS_GPIO
+        int "I2S WS GPIO"
+        depends on VOICE_INMP441
+        default 16
+
+    config VOICE_I2S_SD_GPIO
+        int "I2S SD GPIO"
+        depends on VOICE_INMP441
+        default 17
+
+    config VOICE_LED_GPIO
+        int "WS2812 status LED GPIO"
+        default 38
+        help
+            38 on the Waveshare ESP32-S3-DEV-KIT-N16R8 and the ESP32-S3-DevKitC-1 v1.1, 48 on the DevKitC-1 v1.0.
+
+    config VOICE_RECORD_SECONDS
+        int "Seconds recorded from each microphone after power-up"
+        range 3 60
+        default 30
+
+    config VOICE_UTC_OFFSET_MIN
+        int "Local time, minutes ahead of UTC"
+        range -720 840
+        default 330
+        help
+            Used in file names until WIFI.TXT sets another offset. 330 is India (UTC+05:30).
+
+endmenu

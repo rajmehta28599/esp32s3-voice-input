@@ -1,0 +1,62 @@
+{
+ "model": "medium",
+ "orders": 15,
+ "customer": "en_US-ljspeech-medium",
+ "others": "en_US-amy-medium",
+ "rows": [
+  {
+   "noise": "none",
+   "snr_db": null,
+   "exact": 15,
+   "wrong": 0,
+   "missed": 0,
+   "false": 0,
+   "reply_after_s": 0.61
+  },
+  {
+   "noise": "kitchen",
+   "snr_db": 10,
+   "exact": 14,
+   "wrong": 1,
+   "missed": 0,
+   "false": 0,
+   "reply_after_s": 0.65
+  },
+  {
+   "noise": "kitchen",
+   "snr_db": 5,
+   "exact": 7,
+   "wrong": 1,
+   "missed": 7,
+   "false": 0,
+   "reply_after_s": 0.38
+  },
+  {
+   "noise": "other voices",
+   "snr_db": 20,
+   "exact": 14,
+   "wrong": 1,
+   "missed": 0,
+   "false": 0,
+   "reply_after_s": 0.61
+  },
+  {
+   "noise": "other voices",
+   "snr_db": 10,
+   "exact": 11,
+   "wrong": 4,
+   "missed": 0,
+   "false": 0,
+   "reply_after_s": 0.56
+  },
+  {
+   "noise": "other voices",
+   "snr_db": 5,
+   "exact": 1,
+   "wrong": 6,
+   "missed": 8,
+   "false": 0,
+   "reply_after_s": 0.38
+  }
+ ]
+}

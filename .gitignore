@@ -1,0 +1,15 @@
+# firmware builds
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# sound from real rooms, API keys and saved orders never belong in the repository
+recordings/
+*.wav
+.env
+*.jsonl

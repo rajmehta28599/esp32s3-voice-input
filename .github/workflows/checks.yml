@@ -1,0 +1,43 @@
+name: Checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install pytest pyflakes numpy scipy soundfile pyserial rapidfuzz
+      - run: python -m pyflakes combined_application/app benchmark individual_tests docs tests
+      - run: python -m pytest tests
+
+  firmware:
+    runs-on: ubuntu-latest
+    container: espressif/idf:v6.1.1
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: spc18p8lm4h, dir: individual_tests/spc18p8lm4h }
+          - { name: im69d128s, dir: individual_tests/im69d128s }
+          - { name: inmp441, dir: individual_tests/inmp441 }
+          - { name: combined, dir: combined_application/firmware }
+          - { name: combined-one-mic, dir: combined_application/firmware, defaults: "sdkconfig.defaults;sdkconfig.one_mic" }
+          - { name: combined-two-mics, dir: combined_application/firmware, defaults: "sdkconfig.defaults;sdkconfig.two_mics" }
+    name: firmware (${{ matrix.name }})
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build
+        shell: bash
+        working-directory: ${{ matrix.dir }}
+        run: |
+          . "$IDF_PATH/export.sh"
+          idf.py -D "SDKCONFIG_DEFAULTS=${{ matrix.defaults || 'sdkconfig.defaults' }}" build
